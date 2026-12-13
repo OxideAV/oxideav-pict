@@ -7,7 +7,7 @@
 //! (one implementation):
 //!
 //! * **Probe.** PICT has no magic at offset 0. The score comes from the
-//!   picture-record structure, the way Layer 1 [`crate::probe`] sniffs
+//!   picture-record structure, the way Layer 1 [`mod@crate::probe`] sniffs
 //!   it: the §A-3 version stanza at offset 10 of a record starting at
 //!   byte 0 or byte 512 (`$0011 $02FF` for version 2, `$11 $01` for
 //!   version 1), then a non-rasterising walk of the opcode stream
