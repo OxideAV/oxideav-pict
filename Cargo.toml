@@ -23,7 +23,7 @@ categories = ["multimedia::encoding", "multimedia::images"]
 # contract (`probe` / `info` / `decode*` / `encode*`, IMAGE_CRATE_API)
 # plus crate-local `PictImage` / `PictError` types and never references
 # `oxideav-core`.
-oxideav-core = { version = "0.1", optional = true }
+oxideav-core = { version = "0.3", optional = true }
 # `'jpeg'` ("Photo - JPEG") is by far the compressor real-world
 # `$8200` CompressedQuickTime pictures carry. The payload is a codec
 # boundary (the ImageDescription's cType names the decompressor), so
